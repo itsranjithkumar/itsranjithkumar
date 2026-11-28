@@ -18,7 +18,7 @@ Hey there! I'm an MBA student specializing in **Business Analytics and Finance**
 -  🎓 Pursuing **MBA – Business Analytics & Finance** at **SNS College of Technology, Coimbatore** (2025–2027)
 -  🎓 **B.Com – Banking & Insurance** from **Dr. N.G.P. Arts and Science College** (2020–2023)
 -  💼 Former **Junior Software Engineer** at **Magizh Technologies** (2024–2025)
--  📊 Currently focused on **Data Analytics, SQL, Power BI and Dashboard Development**
+-  📊 Currently focused on **Full Stack Development** using React.js, Next.js, Node.js, Python and AI Integration, while building skills in **Business Analytics**, SQL, Power BI and Dashboard Development through my MBA.**
 -  🌐 Head to my portfolio: <a href="https://itsranjithkumar.netlify.app" target="_blank">**https://itsranjithkumar.netlify.app**</a>
 -  💬 Ask me about Data Analytics, SQL, Python, Power BI, React and Full Stack Development
 -  📫 Feel free to mail me: [msranjithkumar5@gmail.com](mailto:msranjithkumar5@gmail.com)
