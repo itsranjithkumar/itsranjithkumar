@@ -19,12 +19,21 @@ Hey there! I'm an MBA student specializing in **Business Analytics and Finance**
 -  🎓 **B.Com – Banking & Insurance** from **Dr. N.G.P. Arts and Science College** (2020–2023)
 -  💼 Former **Junior Software Engineer** at **Magizh Technologies** (2024–2025)
 -  📊 Currently focused on **Full Stack Development** using React.js, Next.js, Node.js, Python and AI Integration, while building skills in **Business Analytics**, SQL, Power BI and Dashboard Development through my MBA.**
--  🌐 Head to my portfolio: <a href="https://itsranjithkumar.netlify.app" target="_blank">**https://itsranjithkumar.netlify.app**</a>
 -  💬 Ask me about Data Analytics, SQL, Python, Power BI, React and Full Stack Development
 -  📫 Feel free to mail me: [msranjithkumar5@gmail.com](mailto:msranjithkumar5@gmail.com)
 
 
 ## 🛠 Skills
+
+
+**Web Development**
+<p>
+	<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+	<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+	<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+	<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+	<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+</p>
 
 **Data Analytics**
 <p>
@@ -44,14 +53,7 @@ Hey there! I'm an MBA student specializing in **Business Analytics and Finance**
 	<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
 </p>
 
-**Web Development**
-<p>
-	<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-	<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-	<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-	<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-	<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</p>
+
 
 
 ## 📂 Featured Project
